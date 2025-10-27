@@ -10,7 +10,9 @@
 **/node_modules/
 .vs/
 .vscode/
-
+# Ignorar las imagenes 
+SISINFOBACK/Api/wwwroot/
+productos_storage/
 # Configuración y entorno
 appsettings*.Development.json
 appsettings.json.user
