@@ -1,0 +1,24 @@
+# Carpeta de compilación y salida
+[Bb]in/
+[Oo]bj/
+
+# Paquetes de NuGet
+.nuget/
+*.nupkg
+*.snupkg
+**/packages/*
+**/node_modules/
+.vs/
+.vscode/
+
+# Configuración y entorno
+appsettings*.Development.json
+appsettings.json.user
+appsettings.json.example
+
+# Archivos de usuario y temporales de Visual Studio
+*.user
+*.suo
+*.sln.docstates
+*.vshost.exe
+*._
