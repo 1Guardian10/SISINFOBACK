@@ -31,6 +31,9 @@ namespace Aplication.Mapping
             CreateMap<Usuario, ListarUsuarioDTO>()
                 .ForMember(dest => dest.Rol, opt => opt.MapFrom(src => src.rol))
                 .ReverseMap();
+            CreateMap<Usuario, UsuarioMiniDTO>()
+                .ForMember(dest => dest.Rol, opt => opt.MapFrom(src => src.rol));
+
             // mapping para DTO reducido dentro de Pedido
             CreateMap<Usuario, UsuarioMiniDTO>();
             //usuario actualizar

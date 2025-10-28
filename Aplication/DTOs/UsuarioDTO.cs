@@ -51,6 +51,7 @@ namespace Aplication.DTOs
     {
         public Guid id { get; set; }
         public string? nombre { get; set; }
+        public RolDTO? Rol { get; set; }
     }
     public class UsuarioLoginDTO
     {
